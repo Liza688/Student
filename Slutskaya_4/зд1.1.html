@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+    <script>
+    class Greeting {
+        constructor(name) {
+            this.userName = name;
+        }
+        showMessage() {
+            let message = 'Привет, ' + this.userName;
+            alert(message);
+        }
+    }
+    let user = new Greeting('Вася');
+    user.showMessage();
+    </script>
+</body>
+</html>

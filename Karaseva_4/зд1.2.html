@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+    <script>
+     class NameReverser {
+            constructor(name) {
+                this.name = name;
+            }
+            reverse() {
+                let chars = this.name.split('');  
+                let reversedChars = chars.reverse();  
+                let reversedName = reversedChars.join('');
+                return reversedName;
+            }
+            showReverse() {
+                alert('Исходное имя: ' + this.name + '\nПеревёрнутое имя: ' + this.reverse());
+            }
+        }
+        let myName = new NameReverser('Мария');
+        myName.showReverse();
+        console.log(myName.reverse());
+    </script>
+</body>
+</html>
